@@ -12,6 +12,7 @@ summaryLength = 30
   blog = "/blog/:slug/"
   contact = "/contact/:slug/"
   projects = "/projects/:slug/"
+  events = "/:slug/"
 
 [taxonomies]
   tag = "tags"
@@ -79,6 +80,9 @@ summaryLength = 30
     showTaxonomies = true
     groupByYear = true
     paginationWidth = 1
+
+  [markup.goldmark.renderer]
+    unsafe = true
 
   [params.sitemap]
     excludedKinds = ["taxonomy", "term"]

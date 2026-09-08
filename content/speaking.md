@@ -20,6 +20,10 @@ I speak about accessibility, Android/mobile engineering, and building developer 
 * Building engineering systems (quality, delivery, reviews, scaling teams)
 * Smart glasses / assistive tech
 
+## Talks
+
+* [How NOT to Add AI to Your Product](/thinkfluence/) — Thinkfluence 2026
+
 ## Slide decks
 
 Most of my slide decks are on Speaker Deck:
