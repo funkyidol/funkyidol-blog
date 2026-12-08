@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "content/blog/2026/07/ai-coding-with-k-channel-launch/index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "index"
             }
           }
         ]
@@ -155,13 +155,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "content/blog/2026/07/ai-coding-with-k-channel-launch/index.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline of index"
             }
           }
         ],
@@ -187,39 +187,42 @@
   },
   "active": "0658e129ed1d6f10",
   "lastOpenFiles": [
-    "public/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_2fc35cee0b8ba261.png",
-    "resources/_gen/images/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_2fc35cee0b8ba261.png",
-    "public/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_a9f8e38a3007c05f.png",
-    "resources/_gen/images/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_a9f8e38a3007c05f.png",
-    "public/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_a3a9dedadd860240.png",
-    "resources/_gen/images/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_a3a9dedadd860240.png",
-    "public/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_e518f2e6a2ec45bb.webp",
-    "resources/_gen/images/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_e518f2e6a2ec45bb.webp",
-    "public/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_cacd5b036ac5e160.webp",
-    "public/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_b21c2ed6e1da2552.png",
-    "resources/_gen/images/blog/what-shipping-a-product-is-teaching-me-about-codex-and-opencode/feature-image_hu_cacd5b036ac5e160.webp",
-    "content/blog/2026/07/codex-and-opencode-while-shipping/feature-image.png.sb-621c4c6e-Gr8IEH",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch/feature-image_hu_d32266e8c3fe7953.png",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch/feature-image_hu_997b06af99661d60.png",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch/feature-image_hu_43f5d7c5bfae9304.png",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch/feature-image_hu_b403e7070eafdfcb.png",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch/feature-image_hu_fb522636389d6570.webp",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch/feature-image_hu_9a9ca7b9c15994b7.webp",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch/feature-image_hu_6083372d0043ffa5.webp",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch/feature-image_hu_f86365d3c51603e1.png",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch/feature-image_hu_a3b57a44c078f544.webp",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch/feature-image_hu_e949cba91f72cf61.png",
+    "content/blog/2026/07/ai-coding-with-k-channel-launch/feature-image.png",
+    "README.md",
+    "resources/_gen/images/blog/ai-coding-with-k-channel-launch",
+    "public/blog/ai-coding-with-k-channel-launch/index.html",
+    "public/blog/ai-coding-with-k-channel-launch",
+    "public/tags/kmp/index.xml",
+    "public/tags/youtube/index.xml",
+    "public/blog/ai-coding-with-k-is-launching/index.html",
+    "public/blog/ai-coding-with-k-is-launching",
+    "public/tags/youtube/page/1/index.html",
+    "public/tags/youtube/page/1",
+    "public/tags/youtube/page",
+    "content/blog/2026/07/ai-coding-with-k-channel-launch/index.md",
+    "docs/astro_migration_plan.md",
     "content/blog/2026/07/codex-and-opencode-while-shipping/index.md",
     "content/blog/2026/06/ai-moats-are-moving-beyond-model-access/index.md",
     "content/blog/2026/06/ai-moats-are-moving-beyond-model-access/Draft.md",
     "content/blog/ai-moats-are-moving-beyond-model-access/index.md",
-    "content/blog/2026/06/ai-moats-are-moving-beyond-model-access",
     "content/blog/2019/06/why-becoming-staying-productive-in-india-is-difficult-3b27/index.md",
-    "content/blog/2019/06/why-becoming-staying-productive-in-india-is-difficult-3b27",
     "content/blog/2024/06/timber-logging-performance-improvements-in-production-56k7/index.md",
-    "content/blog/2024/06/timber-logging-performance-improvements-in-production-56k7",
     "content/blog/2020/04/regolith-linux-my-descent-into-mouse-less-navigation-17dc/index.md",
-    "content/blog/2020/04/regolith-linux-my-descent-into-mouse-less-navigation-17dc",
     "content/blog/2019/04/novices-guide-to-dependency-injection-dagger2-part-2-benefits-3gop/index.md",
-    "content/blog/2019/04/novices-guide-to-dependency-injection-dagger2-part-2-benefits-3gop",
     "content/blog/2019/02/novices-guide-to-dependency-injection--dagger2---part-1-ga5/index.md",
-    "content/blog/2019/02/novices-guide-to-dependency-injection--dagger2---part-1-ga5",
     "content/blog/2026/05/new-kmp-project-flow/index.md",
-    "content/blog/2026/05/new-kmp-project-flow",
     "content/blog/2025/07/moving-away-from-gitflow-and-feature-branches-3cg0/index.md",
-    "content/blog/2025/07/moving-away-from-gitflow-and-feature-branches-3cg0",
     "content/blog/2026/06/how-to-read-a-book/index.md",
-    "content/blog/2026/06/how-to-read-a-book",
     "content/blog/2026/06/googleio26/index.md",
     "content/blog/2026/05/forward-deployed-engineering/index.md",
     "content/blog/2020/05/exploring-camerax-beta-release-part-1-19hh/index.md",
@@ -229,9 +232,6 @@
     "content/blog/2026/03/deploying-multiple-picoclaw-instances-on-a-single-machine-with-docker/index.md",
     "content/blog/2025/12/beyond-the-visuals-why-audio-ux-is-critical-in-android-xr-2pj2/index.md",
     "content/blog/2026/04/ai-proof-career/index.md",
-    "content/blog/2026/01/Kimi2.5-vs-5.2Codex/index.md",
-    "content/blog/2026/01/2026-new-year-keyboard-upgrade/index.md",
-    "content/blog/how-to-read-a-book/index.md",
-    "content/blog/googleio26/index.md"
+    "content/blog/2026/01/Kimi2.5-vs-5.2Codex/index.md"
   ]
 }

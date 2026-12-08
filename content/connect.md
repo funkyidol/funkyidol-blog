@@ -1,6 +1,6 @@
 ---
 title: "Stay connected"
-description: "Keep learning, building and sharing with Kshitij Aggarwal across Discord, YouTube, LinkedIn and Instagram."
+description: "Keep learning, building and sharing with Kshitij Aggarwal across WhatsApp, YouTube, LinkedIn and Instagram."
 slug: "connect"
 showDate: false
 showReadingTime: false
@@ -254,7 +254,7 @@ layout: simple
     <div class="connect-hero-copy">
       <p>Join the places where I share practical product thinking, AI engineering, and lessons from building real software.</p>
       <div class="connect-actions">
-        <a class="connect-button" href="https://discord.gg/DE9xUZr7pZ" target="_blank" rel="noopener">Join the Discord</a>
+        <a class="connect-button" href="https://chat.whatsapp.com/G1QcCgDVFEV8sAinl3MKwV" target="_blank" rel="noopener">Join the WhatsApp community</a>
         <a class="connect-button connect-button--quiet" href="https://www.youtube.com/@AICodingWithK" target="_blank" rel="noopener">Subscribe on YouTube</a>
       </div>
       <span class="connect-hero-note">Start with one channel. Stay for the ideas, questions and people.</span>
@@ -280,9 +280,9 @@ layout: simple
       </article>
       <article class="connect-channel">
         <span class="connect-channel-label">Build with the community</span>
-        <h3>Discord</h3>
+        <h3>WhatsApp</h3>
         <p>Discuss vision, ask questions, share what you are building and participate in product and engineering conversations.</p>
-        <a class="connect-link" href="https://discord.gg/DE9xUZr7pZ" target="_blank" rel="noopener">Join the Discord ↗</a>
+        <a class="connect-link" href="https://chat.whatsapp.com/G1QcCgDVFEV8sAinl3MKwV" target="_blank" rel="noopener">Join the WhatsApp community ↗</a>
       </article>
       <article class="connect-channel">
         <span class="connect-channel-label">Short-form ideas</span>
@@ -318,8 +318,8 @@ layout: simple
   <section id="community" class="connect-section" aria-labelledby="community-heading">
     <p class="connect-eyebrow">A place to keep learning</p>
     <h2 id="community-heading">Want more product-building notes?</h2>
-    <p>Occasional notes on AI products, engineering and lessons from building real software, shared in the Discord community.</p>
-    <a class="connect-button" href="https://discord.gg/DE9xUZr7pZ" target="_blank" rel="noopener">Join the community</a>
+    <p>Occasional notes on AI products, engineering and lessons from building real software, shared in the WhatsApp community.</p>
+    <a class="connect-button" href="https://chat.whatsapp.com/G1QcCgDVFEV8sAinl3MKwV" target="_blank" rel="noopener">Join the community</a>
   </section>
 
   <section id="about" class="connect-section" aria-labelledby="about-heading">
@@ -345,7 +345,7 @@ layout: simple
         <div class="connect-links-row">
           <a href="https://www.linkedin.com/in/kshitij-aggarwal/" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a href="https://www.youtube.com/@AICodingWithK" target="_blank" rel="noopener">YouTube ↗</a>
-          <a href="https://discord.gg/DE9xUZr7pZ" target="_blank" rel="noopener">Discord ↗</a>
+          <a href="https://chat.whatsapp.com/G1QcCgDVFEV8sAinl3MKwV" target="_blank" rel="noopener">WhatsApp ↗</a>
           <a href="https://instagram.com/aicodingwithk" target="_blank" rel="noopener">Instagram ↗</a>
           <a href="/">funkyidol ↗</a>
         </div>
